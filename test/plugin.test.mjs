@@ -107,6 +107,18 @@ test('a frontmatter without a name fails loud', () => {
   }
 })
 
+test('a frontmatter name that differs from the configured skillName fails loud', () => {
+  const tmp = mkdtempSync(path.join(tmpdir(), 'dshup015-name-mismatch-'))
+  try {
+    const dir = path.join(tmp, SKILL)
+    mkdirSync(dir, { recursive: true })
+    writeFileSync(path.join(dir, 'SKILL.md'), '---\nname: another-name\n---\nbody\n')
+    assert.throws(() => plugin.readSkillBundle(tmp, SKILL), /does not match the configured skillName/)
+  } finally {
+    rmSync(tmp, { recursive: true, force: true })
+  }
+})
+
 test('the Config schema defaults to the packaged skill and a directory resourceBase root', () => {
   const parsed = new plugin.Config({})
   assert.equal(parsed.enabled, true)

@@ -19,6 +19,12 @@
 import { resolveCorridor, spanFromArgv, repoFromArgv, withoutSpanArgv, loadCatalog } from '../lib/route.mjs'
 
 const argv = process.argv.slice(2)
+for (let i = 0; i < argv.length; i++) {
+  if ((argv[i] === '--span' || argv[i] === '--repo') && (argv[i + 1] === undefined || argv[i + 1].startsWith('--'))) {
+    console.error(`missing value for ${argv[i]}`)
+    process.exit(2)
+  }
+}
 const corridor = resolveCorridor({ repoDir: repoFromArgv(argv), span: spanFromArgv(argv) })
 const catalog = await loadCatalog(corridor)
 

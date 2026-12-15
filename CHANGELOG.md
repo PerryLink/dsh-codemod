@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.5] - 2026-12-15
+
+### Fixed
+
+- Audit follow-ups: the P1 host-peer scan now also checks `@deepseek-ai/dsh`, and package metadata/docs are aligned with the DSH 0.3.x line.
+
 ## [3.0.3] - 2026-11-03
 
 ### Added

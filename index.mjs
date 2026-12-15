@@ -30,7 +30,7 @@ const packageRoot = dirname(fileURLToPath(import.meta.url))
 export const Config = Schema.object({
   /** Register the packaged skill (default true). */
   enabled: Schema.boolean().default(true),
-  /** Skill name published to the model catalog. Defaults to the packaged corridor name. */
+  /** Skill directory name and registered skill name; must match SKILL.md frontmatter `name`. Defaults to the packaged corridor name. */
   skillName: Schema.string().default('plugin-upgrade'),
   /** Skill root inside the package; must contain `<skillName>/SKILL.md`. */
   skillsRoot: Schema.string().default(join(packageRoot, 'skills')),
@@ -79,6 +79,7 @@ export function readSkillBundle(skillsRoot, skillName) {
   if (body.trim() === '') throw new Error(`dsh-codemod: skill body is empty at ${skillPath}`)
   const frontmatterName = /^name:\s*(\S+)\s*$/m.exec(text.slice(0, text.indexOf('\n---', 4) + 1))?.[1]
   if (frontmatterName === undefined) throw new Error(`dsh-codemod: skill frontmatter is missing a name at ${skillPath}`)
+  if (frontmatterName !== skillName) throw new Error(`dsh-codemod: skill frontmatter name "${frontmatterName}" does not match the configured skillName "${skillName}" at ${skillPath}`)
   return { frontmatterName, description, whenToUse, body, skillDir: join(skillsRoot, skillName) }
 }
 

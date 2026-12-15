@@ -201,3 +201,26 @@ test('live negative: a family repo already pinned to 0.1.5-rc.1 has no error-sev
   const errors = report.hits.filter(h => h.severity === 'error')
   assert.deepEqual(errors, [], `dsh-autotier should be clean, got: ${errors.slice(0, 5).map(h => `${h.seam} ${h.file}:${h.line}`).join(' | ')}`)
 })
+
+test('CLI rejects missing option values and unknown seam ids instead of silently passing', () => {
+  assert.equal(runCli(['--repo']).status, 2)
+  assert.equal(runCli(['--json']).status, 2)
+  assert.equal(runCli(['--repo', legBGood, '--json']).status, 2)
+  assert.equal(runCli(['--repo', legBGood, '--seams', 'NOPE', '--quiet']).status, 2)
+})
+
+test('P1 checks the host peer @deepseek-ai/dsh as well as @deepseek-ai/dsh-*', () => {
+  const tmp = fs.mkdtempSync(path.join(tmpdir(), 'dsh-codemod-p1-'))
+  try {
+    fs.writeFileSync(path.join(tmp, 'package.json'), JSON.stringify({
+      name: 'dsh-p1-host-peer-fixture',
+      version: '1.0.0',
+      peerDependencies: { '@deepseek-ai/dsh': '>=0.1.2-rc.1 <0.2.0' },
+    }))
+    const hits = scanRepo(tmp, { seams: ['P1'] }).hits.filter(h => h.seam === 'P1')
+    assert.equal(hits.length, 1, 'P1 must inspect the @deepseek-ai/dsh host peer')
+    assert.match(hits[0].detail, /0\.1\.5-alpha\.1/)
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true })
+  }
+})
