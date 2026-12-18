@@ -12,7 +12,7 @@
 > **Alcance: tres corredores cerrados, hasta `0.2.x`.** `legAB` = `0.1.3-alpha.1` → `0.1.5-rc.1`, `legC` = `0.1.5-rc.2` → `0.1.6-alpha.2`, `legD` = `0.1.6-alpha.2 / 0.1.7` → `0.2.x` (medido contra el checkout `0.2.2-alpha.2` y la base `0.2.1-alpha.2` de la guía). `legD` escanea cinco costuras (`D1`–`D5`); el resto de los cambios 0.2 está en **advisory (not scanned)** — un escaneo limpio no certifica compatibilidad con 0.2. Para actualizaciones rutinarias del bundle, use el `updateBundle()` nativo del gestor de plugins del host.
 
 - **Canal de la tienda 1024**: ejecuta `npm i -g dsh1024` una vez y luego `dsh1024 plugin --profile web add dsh-codemod` (cuenta para el ranking de instalaciones de [deepseek1024.com](https://deepseek1024.com)).
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/dsh-codemod)
 [![dshfind](https://dshfind.com/api/badge/PerryLink/dsh-codemod?metric=downloads&lang=es)](https://dshfind.com/es/plugins/PerryLink/dsh-plugin-upgrade?ref=badge)
@@ -88,7 +88,7 @@ El escáner se enruta solo: lee la banda dsh declarada por el repositorio destin
 
 | Superficie | Estado |
 |---|---|
-| Harness | DeepSeek Harness `engines.dsh` = `>=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0` (última verificación registrada del host `dsh-v0.2.3-alpha.1`, 2026-11-22; pins históricos de dev/test `0.2.1-alpha.1`). El índice de corredores está ligado a la evidencia de los tramos que midió: `legAB` = `0.1.3-alpha.1 → 0.1.5-rc.1` (tag `dsh-v0.1.7-alpha.2` = `183f08e9c6dd`; relevo tramo A→B `dsh-v0.1.7-alpha.2` = `5dda764ed3aa`) `legC` = `0.1.5-rc.2 → 0.1.6-alpha.2` (tag `dsh-v0.1.6-alpha.2`), y `legD` = `0.1.6-alpha.2 / 0.1.7 → 0.2.x` (checkout `0.2.2-alpha.2`). Banda de peers `@deepseek-ai/dsh-skill >=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`, `@deepseek-ai/cordis ^4.0.5-alpha.1`, `@deepseek-ai/schemastery ^3.18.5-alpha.1`. |
+| Harness | DeepSeek Harness `engines.dsh` = `>=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0` (última verificación registrada del host `dsh-v0.3.0-rc.4`, 2026-12-18; pins históricos de dev/test `0.3.0-rc.4`). El índice de corredores está ligado a la evidencia de los tramos que midió: `legAB` = `0.1.3-alpha.1 → 0.1.5-rc.1` (tag `dsh-v0.1.7-alpha.2` = `183f08e9c6dd`; relevo tramo A→B `dsh-v0.1.7-alpha.2` = `5dda764ed3aa`) `legC` = `0.1.5-rc.2 → 0.1.6-alpha.2` (tag `dsh-v0.1.6-alpha.2`), y `legD` = `0.1.6-alpha.2 / 0.1.7 → 0.2.x` (checkout `0.2.2-alpha.2`). Banda de peers `@deepseek-ai/dsh-skill >=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`, `@deepseek-ai/cordis ^4.0.5`, `@deepseek-ai/schemastery ^3.18.5`. |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Donde corra Node; el escáner solo usa el sistema de archivos y es neutral respecto a la plataforma |
 | Modelo | Modelos solo de texto totalmente soportados; la habilidad es un Markdown, sin requisitos de herramientas ni visión |

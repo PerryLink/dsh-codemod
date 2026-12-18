@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.0.6] - 2026-12-18
+
+### Changed
+
+- Compatibility: verify against DeepSeek Harness 0.3.0-rc.4 and refresh the five-language README verification stamps and compatibility table. Dev dependencies `@deepseek-ai/dsh-skill` and `@deepseek-ai/dsh-working-directory` move to `0.3.0-rc.4`, and the dev toolchain moves to Cordis `^4.2.1` / Schemastery `^3.20.1`; `dshWorkshop.compatibility.dshVersions` gains `0.3.0-rc.4`. The corridor index and its closed 0.2.x scope are unchanged.
+
 ## [3.0.5] - 2026-12-15
 
 ### Fixed
@@ -109,7 +115,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - **The compatibility row advertised the wrong target line.** All five READMEs still named `0.1.5-rc.1` (with `legC` on `0.1.6-alpha.2`) as the host this package targets, and printed a four-clause peer band, while the dev/test pins had already moved to `0.2.1-alpha.1` and the band had gained its 0.2 clauses. The row now names `dsh-v0.2.1-alpha.1` and the real band.
-- The corridor spans themselves are untouched: `legAB` stays evidence-bound to `0.1.3-alpha.1 -> 0.1.5-rc.1` and `legC` to `0.1.5-rc.2 -> 0.1.6-alpha.2`. A corridor is a closed, measured span 鈥?the row records which host line the package runs on, not what the cards measure.
+- The corridor spans themselves are untouched: `legAB` stays evidence-bound to `0.1.3-alpha.1 -> 0.1.5-rc.1` and `legC` to `0.1.5-rc.2 -> 0.1.6-alpha.2`. A corridor is a closed, measured span — the row records which host line the package runs on, not what the cards measure.
 - A `|| >=0.2.1-0 <0.3.0` clause is appended to the peer band, as every earlier prerelease tuple gained its own clause.
 
 

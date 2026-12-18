@@ -12,7 +12,7 @@
 > **दायरा: तीन बंद कॉरिडोर, `0.2.x` तक।** `legAB` = `0.1.3-alpha.1` → `0.1.5-rc.1`, `legC` = `0.1.5-rc.2` → `0.1.6-alpha.2`, `legD` = `0.1.6-alpha.2 / 0.1.7` → `0.2.x` (`0.2.2-alpha.2` checkout और गाइड के `0.2.1-alpha.2` बेसलाइन पर मापा गया)। `legD` केवल पाँच सीमें (`D1`–`D5`) स्कैन करता है; बाकी 0.2 बदलाव **advisory (not scanned)** में हैं — साफ़ स्कैन 0.2 अनुरूपता का प्रमाण नहीं है। सामान्य bundle अपडेट के लिए host plugin manager का native `updateBundle()` उपयोग करें।
 
 - **1024 स्टोर चैनल**: एक बार `npm i -g dsh1024` चलाएँ, फिर `dsh1024 plugin --profile web add dsh-codemod` (यह [deepseek1024.com](https://deepseek1024.com) की इंस्टॉल रैंकिंग में गिना जाता है)।
-अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-c71d23?logo=gitee)](https://gitee.com/perrylink/dsh-codemod)
 [![dshfind](https://dshfind.com/api/badge/PerryLink/dsh-codemod?metric=downloads&lang=hi)](https://dshfind.com/hi/plugins/PerryLink/dsh-codemod?ref=badge)
@@ -88,7 +88,7 @@ DeepSeek Harness के लिए प्लगइन अपग्रेड स�
 
 | सतह | स्थिति |
 |---|---|
-| हार्नेस | DeepSeek Harness `engines.dsh` = `>=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0` (अंतिम दर्ज होस्ट सत्यापन `dsh-v0.2.3-alpha.1`, 2026-11-22; ऐतिहासिक dev/test पिन `0.2.1-alpha.1`)। कॉरिडोर इंडेक्स उन्हीं स्पैनों के प्रमाण से बंधा है जिन्हें उसने मापा: `legAB` = `0.1.3-alpha.1 → 0.1.5-rc.1` (tag `dsh-v0.1.7-alpha.2` = `183f08e9c6dd`; पैर A→B हैंडऑफ़ `dsh-v0.1.7-alpha.2` = `5dda764ed3aa`) `legC` = `0.1.5-rc.2 → 0.1.6-alpha.2` (tag `dsh-v0.1.6-alpha.2`), और `legD` = `0.1.6-alpha.2 / 0.1.7 → 0.2.x` (`0.2.2-alpha.2` checkout)। पीयर बैंड `@deepseek-ai/dsh-skill >=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`, `@deepseek-ai/cordis ^4.0.5-alpha.1`, `@deepseek-ai/schemastery ^3.18.5-alpha.1`। |
+| हार्नेस | DeepSeek Harness `engines.dsh` = `>=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0` (अंतिम दर्ज होस्ट सत्यापन `dsh-v0.3.0-rc.4`, 2026-12-18; ऐतिहासिक dev/test पिन `0.3.0-rc.4`)। कॉरिडोर इंडेक्स उन्हीं स्पैनों के प्रमाण से बंधा है जिन्हें उसने मापा: `legAB` = `0.1.3-alpha.1 → 0.1.5-rc.1` (tag `dsh-v0.1.7-alpha.2` = `183f08e9c6dd`; पैर A→B हैंडऑफ़ `dsh-v0.1.7-alpha.2` = `5dda764ed3aa`) `legC` = `0.1.5-rc.2 → 0.1.6-alpha.2` (tag `dsh-v0.1.6-alpha.2`), और `legD` = `0.1.6-alpha.2 / 0.1.7 → 0.2.x` (`0.2.2-alpha.2` checkout)। पीयर बैंड `@deepseek-ai/dsh-skill >=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`, `@deepseek-ai/cordis ^4.0.5`, `@deepseek-ai/schemastery ^3.18.5`। |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | प्लेटफ़ॉर्म | जहाँ Node चले; स्कैनर केवल फ़ाइल सिस्टम पढ़ता है और प्लेटफ़ॉर्म-निरपेक्ष है |
 | मॉडल | केवल-पाठ मॉडल पूरी तरह समर्थित; स्किल एक Markdown है, किसी टूल या विज़न की आवश्यकता नहीं |
