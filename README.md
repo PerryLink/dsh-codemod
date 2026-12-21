@@ -7,6 +7,8 @@
 
 # ⬆️ dsh-codemod
 
+> **Toolchain Consolidation Notice:** This CLI is being consolidated into the unified developer CLI **`dsh-dev`** (`PerryLink/dsh-dev`). For new workflows, prefer `npx dsh-dev codemod`. This package remains available for backward compatibility (never unpublished).
+
 > **Renamed:** previously `dsh-plugin-upgrade`; now **`dsh-codemod`**. Old repo stays as a pointer/backup. New home: https://github.com/PerryLink/dsh-codemod
 
 > **Non-official companion tool.** Part of the DSH standards family; not a certification, accreditation, security audit, or official endorsement. Standard: https://github.com/PerryLink/dsh-standards. The `dsh.standards` block is a `not-run` placeholder, not a pass.
