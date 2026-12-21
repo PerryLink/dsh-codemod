@@ -1,7 +1,7 @@
 {
   "name": "dsh-codemod",
   "version": "3.0.7",
-  "description": "Plugin-author upgrade skill for DeepSeek Harness: one package, one corridor index - the scanner detects the caller peer band and routes to the matching closed corridor card (0.1.3-alpha.1 -> 0.1.5-rc.1 as legs A+B, 0.1.5-rc.2 -> 0.1.6-alpha.2 as leg C, and 0.1.6-alpha.2/0.1.7 -> 0.2.x as leg D), with a zero-dependency seam scanner shipped as a bundle skill and an npx CLI.",
+  "description": "Plugin-author upgrade skill for DeepSeek Harness: detects peer version bands and routes to closed migration corridor cards (0.1.x -> 0.2.x+), shipped with a zero-dependency seam scanner as a bundle skill and npx CLI.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PerryLink/dsh-codemod.git"
@@ -53,6 +53,7 @@
   ],
   "sideEffects": false,
   "dsh": {
+    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
@@ -131,8 +132,8 @@
     "client-slots"
   ],
   "engines": {
-    "node": "^22.19.0 || >=24.0.0",
-    "dsh": ">=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+    "node": ">=24.9.0 <25",
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
   },
   "packageManager": "pnpm@11.7.0",
   "peerDependencies": {
@@ -144,7 +145,7 @@
     "@deepseek-ai/cordis": "^4.2.1",
     "@deepseek-ai/dsh-skill": "0.3.0-rc.4",
     "@deepseek-ai/schemastery": "^3.20.1",
-    "@types/node": "^22.20.5",
+    "@types/node": "^24.0.0",
     "typescript": "^5.9.0",
     "@deepseek-ai/dsh-working-directory": "0.3.0-rc.4"
   },

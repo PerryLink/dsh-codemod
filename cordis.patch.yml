@@ -9,7 +9,7 @@
 # developer action. Every key below is a Config field (Schemastery schema);
 # invalid values fail the profile load loudly. See README.md "Configuration".
 - insert:
-    - id: dsh-codemod
+    - id: perrylink-codemod
       name: dsh-codemod
       config:
         # Register the packaged skill. Default true.
