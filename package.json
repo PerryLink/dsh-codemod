@@ -1,6 +1,6 @@
 {
   "name": "dsh-codemod",
-  "version": "3.0.7",
+  "version": "3.0.8",
   "description": "Plugin-author upgrade skill for DeepSeek Harness: detects peer version bands and routes to closed migration corridor cards (0.1.x -> 0.2.x+), shipped with a zero-dependency seam scanner as a bundle skill and npx CLI.",
   "repository": {
     "type": "git",
