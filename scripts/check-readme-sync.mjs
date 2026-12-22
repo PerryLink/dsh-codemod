@@ -1,3 +1,4 @@
+// @ts-nocheck
 // SPDX-License-Identifier: Apache-2.0
 // Five-language README sync gate: every README must carry the same number of
 // `## ` sections as the English source and state the install command.
