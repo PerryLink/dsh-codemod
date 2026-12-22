@@ -1,14 +1,9 @@
 [
   {
-    "path": "docs/assets/dsh-plugin-upgrade-hero.png",
+    "path": "docs/assets/dsh-codemod-hero-en-dark.png",
     "kind": "hero",
-    "alt": "dsh-plugin-upgrade terminal output",
-    "caption": "Real dsh-plugin-upgrade test run; test suite green."
-  },
-  {
-    "path": "docs/assets/dsh-plugin-upgrade-demo.gif",
-    "kind": "demo",
-    "alt": "Animated dsh-plugin-upgrade terminal session",
-    "caption": "The same run, assembled line by line."
+    "alt": "dsh-codemod real terminal output of pnpm test with test suite green",
+    "caption": "Real capture: terminal output of pnpm test showing the dsh-codemod corridor suite passing.",
+    "real": true
   }
 ]

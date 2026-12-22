@@ -122,12 +122,10 @@
     "dsh",
     "dsh-plugin",
     "deepseek-harness",
-    "deepseek",
     "cordis",
     "plugin-upgrade",
     "migration",
     "skill",
-    "version-card",
     "scanner",
     "client-slots"
   ],
