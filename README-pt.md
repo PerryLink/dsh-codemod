@@ -76,7 +76,7 @@ Opções completas de patch de perfil e flags CLI estão documentadas em [docs/c
 ## Compatibilidade
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Zero dependências de execução · Última verificação em `dsh-v0.3.0-rc.4` (2026-12-18)
+DSH `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Zero dependências de execução · Última verificação em `dsh-v0.4.0-alpha.1` (2026-12-24)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
