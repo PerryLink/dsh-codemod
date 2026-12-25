@@ -76,7 +76,7 @@ Las opciones completas del parche de perfil y banderas CLI se documentan en [doc
 ## Compatibilidad
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Cero dependencias de ejecución · Última verificación en `dsh-v0.3.0-rc.4` (2026-12-18)
+DSH `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Cero dependencias de ejecución · Última verificación en `dsh-v0.3.0-rc.4` (2026-12-18)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
