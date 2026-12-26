@@ -28,6 +28,8 @@ dsh plugin --profile web add dsh-codemod
 
 ```sh
 dsh --profile web --dump-config | grep -A3 'id: dsh-plugin-upgrade'
+# Windows PowerShell
+dsh --profile web --dump-config | Select-String 'id: dsh-plugin-upgrade'
 ```
 
 3. टर्मिनल से प्लगइन रिपॉजिटरी स्कैन करें:

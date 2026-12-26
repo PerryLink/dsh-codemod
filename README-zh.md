@@ -27,7 +27,10 @@ dsh plugin --profile web add dsh-codemod
 2. 核对挂载状态：
 
 ```sh
+# macOS / Linux
 dsh --profile web --dump-config | grep -A3 'id: dsh-plugin-upgrade'
+# Windows PowerShell
+dsh --profile web --dump-config | Select-String -Pattern 'id: dsh-plugin-upgrade' -Context 0,3
 ```
 
 3. 扫描待升级的插件仓库：
