@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.0.12] - 2026-12-27
+
+- Compatibility: support DeepSeek Harness `0.4.0-rc.1` and Node `>=24.9.0 <25 || >=26.13.1`.
+
 ## [3.0.6] - 2026-12-18
 
 ### Changed
