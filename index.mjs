@@ -110,5 +110,6 @@ export function apply(ctx, config = {}) {
       resourceBase: { kind: 'directory', path: skillDir },
       invocation: { modelInvocable: true, userInvocable: resolved.userInvocable },
     }),
+    `dsh-codemod: ${frontmatterName} skill`,
   )
 }
