@@ -11,8 +11,8 @@ name: Compat
 #      dsh-headless, assert the bundle row mounts (dump-config), and run one keyless
 #      headless task. MISSING_CREDENTIAL proves the plugin tree loaded; a hang (pending
 #      service) hits the 120s timeout and fails, which is how a missing injected service
-#      surfaces. The matrix keeps BOTH published lines the peer band admits, so a change
-#      that silently drops the older supported line fails here.
+#      surfaces. The matrix keeps the declared floor (0.3.0-rc.4) and the current
+#      0.4.0-rc.1 line both installable, so a change that silently drops the floor fails here.
 #   4. uninstall: the profile install must be fully reversible.
 # Platform guard: every assertion here is platform-neutral.
 on:
@@ -104,20 +104,20 @@ jobs:
             echo "FAIL: expected exit 1 for a leg-A S9 (renamed persona) hit, got $code_a"
             exit 1
           fi
-          if [ "$code_retired" -ne 0 ]; then
-            echo "FAIL: the retired C3 id must match nothing, got $code_retired"
+          if [ "$code_retired" -ne 2 ]; then
+            echo "FAIL: the retired C3 id must be rejected as an unknown seam id (exit 2), got $code_retired"
             exit 1
           fi
-          echo "CLI seam detection OK (leg A + leg B, retired C3 inert)"
+          echo "CLI seam detection OK (leg A + leg B, retired C3 rejected as unknown)"
 
   profile:
     strategy:
       fail-fast: false
-      # Both published harness lines this plugin's dshWorkshop compatibility list admits:
-      # the rc line npm installs by default and the older rc.1-line release the peer band
-      # must keep working.
+      # The declared floor (0.3.0-rc.4) and the current 0.4.0-rc.1 line from
+      # engines.dsh; the floor stays supported and the default-installed line is
+      # the release candidate we verify against.
       matrix:
-        dsh: ['0.1.6-alpha.2', '0.1.7-alpha.2', '0.1.7-rc.2']
+        dsh: ['0.3.0-rc.4', '0.4.0-rc.1']
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
