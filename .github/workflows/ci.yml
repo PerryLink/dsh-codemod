@@ -11,10 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Temporarily gate the macOS leg: GitHub's hosted macOS runners are
-        # capacity-constrained and jobs get cancelled before a runner is
-        # assigned. Set the repository variable MACOS_CI=true to restore it.
-        os: ${{ vars.MACOS_CI == 'true' && fromJson('["ubuntu-latest", "macos-latest", "windows-latest"]') || fromJson('["ubuntu-latest", "windows-latest"]') }}
+        os: [ubuntu-latest, macos-latest, windows-latest]
         node: [22, 24]
     runs-on: ${{ matrix.os }}
     steps:
