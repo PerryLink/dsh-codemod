@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.0.14] - 2026-12-29
+
+- i18n: add 9-language localization (zh-TW/fr/ru/es/pt/de/ja) for READMEs.
+
 ## [3.0.13] - 2026-12-29
 
 - feat(scanner): extend `legE` to `0.3.0-rc.5` with `E4`-`E10` seams and add the read-only `legF` corridor (`0.3.x -> 0.4.0-rc.1`, Cordis 4.3.0) with seven seams and automatic routing for 0.2.3+ / 0.3.x / 0.4.x bands.
