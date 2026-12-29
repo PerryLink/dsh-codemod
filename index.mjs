@@ -86,7 +86,7 @@ export function readSkillBundle(skillsRoot, skillName) {
 /**
  * Register the packaged skill. Registration is an effect: the disposer returned
  * by `ctx.skills.register()` removes the contribution on unload.
- * @param {{ effect: (factory: () => unknown) => unknown, skills: { register: (registration: Record<string, unknown>) => unknown } }} ctx - Cordis context with the injected `skills` service.
+ * @param {{ effect: (factory: () => unknown, label?: string) => unknown, skills: { register: (registration: Record<string, unknown>) => unknown } }} ctx - Cordis context with the injected `skills` service.
  * @param {{ enabled?: boolean, skillName?: string, skillsRoot?: string, userInvocable?: boolean }} [config] - validated plugin configuration.
  */
 export function apply(ctx, config = {}) {

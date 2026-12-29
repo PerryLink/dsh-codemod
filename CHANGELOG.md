@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.0.13] - 2026-12-29
+
+- feat(scanner): extend `legE` to `0.3.0-rc.5` with `E4`-`E10` seams and add the read-only `legF` corridor (`0.3.x -> 0.4.0-rc.1`, Cordis 4.3.0) with seven seams and automatic routing for 0.2.3+ / 0.3.x / 0.4.x bands.
+- chore: keep the checked-JS type surface green for the new scanner files.
+
 ## [3.0.12] - 2026-12-27
 
 - Compatibility: support DeepSeek Harness `0.4.0-rc.1` and Node `>=24.9.0 <25 || >=26.13.1`.
