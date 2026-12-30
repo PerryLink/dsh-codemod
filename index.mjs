@@ -16,6 +16,7 @@ import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import Schema from '@deepseek-ai/schemastery'
+import { isFiberLive } from '@perrylink/dsh-core/runtime/lifecycle'
 
 export const name = 'dsh-codemod'
 export const inject = ['skills']
@@ -90,7 +91,7 @@ export function readSkillBundle(skillsRoot, skillName) {
  * @param {{ enabled?: boolean, skillName?: string, skillsRoot?: string, userInvocable?: boolean }} [config] - validated plugin configuration.
  */
 export function apply(ctx, config = {}) {
-  if (ctx?.fiber?.isDisposed || ctx?.fiber?.signal?.aborted) return
+  if (!isFiberLive(ctx)) return
   const resolved = {
     enabled: config.enabled ?? true,
     skillName: config.skillName ?? 'plugin-upgrade',
