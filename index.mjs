@@ -90,6 +90,7 @@ export function readSkillBundle(skillsRoot, skillName) {
  * @param {{ enabled?: boolean, skillName?: string, skillsRoot?: string, userInvocable?: boolean }} [config] - validated plugin configuration.
  */
 export function apply(ctx, config = {}) {
+  if (ctx?.fiber?.isDisposed || ctx?.fiber?.signal?.aborted) return
   const resolved = {
     enabled: config.enabled ?? true,
     skillName: config.skillName ?? 'plugin-upgrade',

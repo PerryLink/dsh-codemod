@@ -17,7 +17,7 @@
 
 ### 装完后第一句试试
 
-> 使用 dsh-codemod 对当前工作区执行一次快速检查并输出结构化摘要。
+> 运行 `npx dsh-codemod --repo ../my-plugin` 扫描目标插件仓库所属的 `0.1.x → 0.2.x` 迁移走廊，或唤醒 `plugin-upgrade` 技能按接缝清单逐条修复。
 
 ## 简介
 
@@ -85,13 +85,13 @@ npx dsh-codemod --repo ../my-plugin
 ## 安全边界、权限与已知限制
 
 - **只读文件系统扫描**：声明权限仅 `filesystem:read`，不自动改写目标仓库代码，也不发起外部网络请求。
-- **封闭走廊边界**：仅覆盖 `legAB`、`legC` 与 `legD`（扫描 `D1`–`D5`，其余 0.2 变更列为人工复核建议项）；扫描全绿只是必要条件，仍需在真实宿主做冒烟验证。
+- **封闭走廊边界**：内置离线扫描器覆盖 `legAB`、`legC` 与 `legD`（`0.1.3` → `0.2.x`，含 `D1`–`D5`）；若需从 `0.3.x` / `0.4.0-rc.x` 升级至 **`0.4.1-alpha.1`**（PTC 默认模式、移除 `presets/cordis.patch.yml`、`Node ^24.22.3 || >=26.13.1`），请配合 [`dsh-primer`](https://github.com/PerryLink/dsh-primer)、[`dsh-clinic`](https://github.com/PerryLink/dsh-clinic) 与 [`dshdev`](https://github.com/PerryLink/dshdev) 完成校验与冒烟验证。
 - **非官方认证**：属于社区规范工具家族（参考 [dsh-standards](https://github.com/PerryLink/dsh-standards)）；请勿在同一 profile 同时挂载已退役的 `dsh-plugin-upgrade`，以免技能名冲突。
 
 ## 兼容性
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 零运行时依赖 · 最近核验 `dsh-v0.4.0-rc.1`（2026-12-24）
+DSH `>=0.4.0-rc.1 <0.5.0-0`（插件本体已对齐 `0.4.1-alpha.1` 与 fiber disposed 守卫）· Node `^24.22.3 || >=26.13.1` · 零运行时依赖 · 最近核验 `dsh-v0.4.1-alpha.1`（2026-12-29）
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
