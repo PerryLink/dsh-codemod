@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.0.15] - 2027-01-02
+
+- Docs: standardize the 11-language READMEs, market docs, and documentation gate.
+- Release: patch version bump.
+
 ## [3.0.14] - 2026-12-29
 
 - i18n: add 9-language localization (zh-TW/fr/ru/es/pt/de/ja) for READMEs.
