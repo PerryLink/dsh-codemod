@@ -1,6 +1,6 @@
 # dsh-codemod
 
-[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [Français](README-fr.md) · [Русский](README-ru.md) · [Español](README-es.md) · [Português](README-pt.md) · **Deutsch** · [日本語](README-ja.md) · [हिन्दी](README-hi.md)
+[简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 **Upgrade-Skill für Plugin-Autoren und abhängigkeitsfreier Seam-Scanner für DeepSeek Harness — ein Korridor-Index für die drei geschlossenen Migrationskorridore von `0.1.x` bis `0.2.x`.**
 

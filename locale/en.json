@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin Upgrade Codemod",
+    "description": "Plugin-author upgrade skill and zero-dependency seam scanner for DeepSeek Harness: detects peer version bands and routes to three closed migration corridors (0.1.x -> 0.2.x) via the plugin-upgrade skill and npx CLI.",
+    "detail": "docs/MARKET-en.md"
+  }
+}

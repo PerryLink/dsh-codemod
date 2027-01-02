@@ -1,6 +1,6 @@
 # dsh-codemod
 
-**简体中文** · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [Français](README-fr.md) · [Русский](README-ru.md) · [Español](README-es.md) · [Português](README-pt.md) · [Deutsch](README-de.md) · [日本語](README-ja.md) · [हिन्दी](README-hi.md)
+[简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 **面向 DeepSeek Harness 插件作者的升级技能与零依赖接缝扫描器——一个索引路由 `0.1.x` 到 `0.2.x` 的三条封闭迁移走廊。**
 

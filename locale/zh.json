@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件升级技能",
+    "description": "面向 DeepSeek Harness 插件作者的升级技能与零依赖接缝扫描器：自动识别 peer 版本带并路由至三条封闭迁移走廊（0.1.x -> 0.2.x），同时提供按需加载的 plugin-upgrade 技能与 npx CLI。",
+    "detail": "docs/MARKET-zh.md"
+  }
+}

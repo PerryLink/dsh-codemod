@@ -1,6 +1,6 @@
 # dsh-codemod
 
-[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [Français](README-fr.md) · **Русский** · [Español](README-es.md) · [Português](README-pt.md) · [Deutsch](README-de.md) · [日本語](README-ja.md) · [हिन्दी](README-hi.md)
+[简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 **Навык обновления для авторов плагинов и сканер точек стыковки без зависимостей для DeepSeek Harness — единый индекс, маршрутизирующий три закрытых коридора миграции от `0.1.x` к `0.2.x`.**
 

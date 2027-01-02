@@ -1,6 +1,6 @@
 # dsh-codemod
 
-[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · **Français** · [Русский](README-ru.md) · [Español](README-es.md) · [Português](README-pt.md) · [Deutsch](README-de.md) · [日本語](README-ja.md) · [हिन्दी](README-hi.md)
+[简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 **Compétence de mise à niveau pour auteurs de plugins et scanner de coutures sans dépendance pour DeepSeek Harness — un index unique routant les couloirs de migration fermés de `0.1.x` à `0.2.x`.**
 

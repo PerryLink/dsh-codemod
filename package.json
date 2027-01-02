@@ -24,6 +24,7 @@
       "types": "./types.d.ts",
       "default": "./lib/scan.mjs"
     },
+    "./locale/*.json": "./locale/*.json",
     "./package.json": "./package.json"
   },
   "bin": {
@@ -43,16 +44,17 @@
     "AGENTS.md",
     "THIRD_PARTY_NOTICES.md",
     "README.md",
-    "README-zh.md",
-    "README-zh-TW.md",
     "README-en.md",
-    "README-fr.md",
-    "README-ru.md",
+    "README-zh-TW.md",
+    "README-ja.md",
+    "README-ko.md",
+    "README-hi.md",
     "README-es.md",
     "README-pt.md",
+    "README-fr.md",
     "README-de.md",
-    "README-ja.md",
-    "README-hi.md",
+    "README-ru.md",
+    "locale/*.json",
     "LICENSE",
     "STANDARDS.md",
     "MIGRATION.md"
@@ -162,7 +164,7 @@
   },
   "scripts": {
     "test": "node --test \"test/*.test.mjs\"",
-    "check": "tsc -p tsconfig.check.json",
+    "check": "tsc -p tsconfig.check.json && pnpm run typecheck:ci && pnpm run typecheck:checkout && pnpm run verify",
     "typecheck:ci": "tsc -p tsconfig.check.ci.json",
     "typecheck:checkout": "tsc -p tsconfig.checkout.json --noEmit",
     "scan": "node scripts/scan-0.1.5.mjs",
